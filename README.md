@@ -24,6 +24,16 @@ WINEDLLOVERRIDES="av_libglesv2=d"
 
 That's the whole trick. Everything below is just how to get there starting from nothing — and an explanation of why, if you're curious.
 
+## Does it work?
+
+Confirmed working on my setup:
+
+- **Apple M1 Pro**, macOS 26.5
+- **Wine** 10.0 (the `wine-stable` Homebrew cask)
+- Launcher v1.0.11, both the Despothes Grove and Mabon's Gamble clients
+
+It should work on any Apple Silicon Mac, and almost certainly on Intel Macs too. But I've only tested it on mine — so if it **doesn't** work for you, please [open an issue](https://github.com/Turtle406/the-realm-online-mac/issues) and tell me what you ran and what happened. I'd genuinely like to help, and it'll make this guide better for the next person. If it *did* work for you, I'd love to hear that too.
+
 ## What's actually going on (if you care)
 
 The launcher is a modern .NET 8 app built with [Avalonia](https://avaloniaui.net/). On Windows it draws its interface through something called ANGLE, which hands the drawing off to Direct3D (the graphics system). Running that under Wine on an Apple Silicon Mac, that hand-off quietly fails — the window comes up, the background image even shows, but the whole interface layer paints solid black.
