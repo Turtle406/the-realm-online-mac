@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Don't commit the proprietary launcher installer — link to the official one instead
+*.msi
+
+# Local logs / scratch
+*.log
