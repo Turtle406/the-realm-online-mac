@@ -6,9 +6,11 @@ How to get **[The Realm Online](https://www.realmserver.com)** — the MMORPG fr
 
 ## Why I made this
 
-I'm not a developer. I've been paying for a Realm account for years, and when I moved to an Apple Silicon Mac the launcher just gave me a black box — the window opens, but there's nothing in it. No Play button, no menus, nothing to click. The game logic was actually running the whole time (it was even downloading my files in the background), I just couldn't see any of it.
+I switched to a Mac almost 20 years ago, but I never quit The Realm — and I kept paying for my account the whole time. I kept a Windows machine around for a thing or two, but it always just collected dust, and it finally aged out. Not long ago I realized there wasn't a Microsoft OS in the house. I still wanted to play. So this is what came out of that.
 
-I went down a lot of forum threads that all pointed at the wrong thing. The actual fix turned out to be one line. I figured I can't be the only Mac person who's paid for this game and ended up staring at a black rectangle, so I wrote down what worked. If it gets even a couple more people back in game and supporting the folks keeping a 25+ year old MMO alive, that's worth a first repo.
+I'd tried getting it running on the Mac a few times over the years and always hit the same wall: the launcher opens as a black box. The window's there but it's empty — no Play button, nothing to click. The game's actually running behind it (it'll even download your files), you just can't see any of it.
+
+I'm not a developer, and the forum threads I found all pointed at the wrong fix. The thing that actually worked is one line. I figured I'm probably not the only Mac player who's been quietly paying for this game and staring at a black rectangle, so I wrote it down. If it gets a few more people back in and supporting the folks keeping a 25+ year old MMO alive, that's worth a first repo.
 
 — Dan
 
